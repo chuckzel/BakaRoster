@@ -1,7 +1,7 @@
-using BakaRoster.DataConnector.Models;
 using BakaRoster.Domain.Models.Bakalari;
+using BakaRoster.Infrastructure.DataConnector.Models;
 
-namespace BakaRoster.DataConnector;
+namespace BakaRoster.Infrastructure.DataConnector;
 
 public static class MappingExtensions
 {

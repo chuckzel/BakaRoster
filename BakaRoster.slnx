@@ -8,7 +8,7 @@
   </Folder>
   <Folder Name="/src/Infrastructure/" />
   <Folder Name="/src/Infrastructure/AuxDataStore/">
-    <Project Path="src/Infrastructure/ExtDataDb/BakaRoster.Infrastructure.AuxDataStore.csproj" />
+    <Project Path="src/Infrastructure/AuxDataStore/BakaRoster.Infrastructure.AuxDataStore.csproj" />
   </Folder>
   <Folder Name="/src/Infrastructure/Csv/">
     <Project Path="src/Infrastructure/Csv/Bakalari.Infrastructure.Csv.csproj" />
@@ -18,7 +18,7 @@
   </Folder>
   <Folder Name="/src/Presentation/" />
   <Folder Name="/src/Presentation/Cli/">
-    <Project Path="src/Presentation/SqlExporter/BakaRoster.Cli.csproj" />
+    <Project Path="src/Presentation/Cli/BakaRoster.Cli.csproj" />
   </Folder>
   <Folder Name="/src/Presentation/WebApi/">
     <Project Path="src/Presentation/WebApi/BakaRoster.WebApi.csproj" />
