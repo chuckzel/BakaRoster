@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace BakaRoster.DataConnector.Models;
+namespace BakaRoster.Infrastructure.DataConnector.Models;
 
 public partial class Ucitele
 {

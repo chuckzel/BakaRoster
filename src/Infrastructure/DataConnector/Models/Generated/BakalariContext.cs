@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
 
-namespace BakaRoster.DataConnector.Models;
+namespace BakaRoster.Infrastructure.DataConnector.Models;
 
 public partial class BakalariContext : DbContext
 {

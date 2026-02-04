@@ -16,7 +16,7 @@ dotnet tool install --global dotnet-ef
 $tableArgs = $Tables | ForEach-Object { "-t", $_ }
 dotnet ef dbcontext scaffold $ConnectionString Microsoft.EntityFrameworkCore.SqlServer `
     --output-dir "./Models/Generated" `
-    --namespace "BakaRoster.DataConnector.Models" `
+    --namespace "BakaRoster.Infrastructure.DataConnector.Models" `
     $tableArgs `
     --force `
     --no-pluralize `

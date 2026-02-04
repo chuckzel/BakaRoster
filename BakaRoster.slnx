@@ -7,11 +7,11 @@
     <Project Path="src/Domain/BakaRoster.Domain.csproj" />
   </Folder>
   <Folder Name="/src/Infrastructure/" />
-  <Folder Name="/src/Infrastructure/DataConnector/">
-    <Project Path="src/Infrastructure/DataConnector/BakaRoster.DataConnector.csproj" />
+  <Folder Name="/src/Infrastructure/AuxDataStore/">
+    <Project Path="src/Infrastructure/ExtDataDb/BakaRoster.Infrastructure.AuxDataStore.csproj" />
   </Folder>
-  <Folder Name="/src/Infrastructure/ExtDataDb/">
-    <Project Path="src/Infrastructure/ExtDataDb/BakaRoster.ExtDataDb.csproj" />
+  <Folder Name="/src/Infrastructure/DataConnector/">
+    <Project Path="src/Infrastructure/DataConnector/BakaRoster.Infrastructure.DataConnector.csproj" />
   </Folder>
   <Folder Name="/src/Presentation/" />
   <Folder Name="/src/Presentation/SqlExporter/">

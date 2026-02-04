@@ -1,6 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 
-namespace BakaRoster.DataConnector.Models;
+namespace BakaRoster.Infrastructure.DataConnector.Models;
 
 /// <summary>
 /// Read-only EF Core DbContext for Bakalari database.
