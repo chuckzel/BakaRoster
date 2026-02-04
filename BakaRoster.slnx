@@ -14,8 +14,8 @@
     <Project Path="src/Infrastructure/DataConnector/BakaRoster.Infrastructure.DataConnector.csproj" />
   </Folder>
   <Folder Name="/src/Presentation/" />
-  <Folder Name="/src/Presentation/SqlExporter/">
-    <Project Path="src/Presentation/SqlExporter/BakaRoster.SqlExporter.csproj" />
+  <Folder Name="/src/Presentation/Cli/">
+    <Project Path="src/Presentation/SqlExporter/BakaRoster.Cli.csproj" />
   </Folder>
   <Folder Name="/src/Presentation/WebApi/">
     <Project Path="src/Presentation/WebApi/BakaRoster.WebApi.csproj" />
