@@ -10,6 +10,9 @@
   <Folder Name="/src/Infrastructure/AuxDataStore/">
     <Project Path="src/Infrastructure/ExtDataDb/BakaRoster.Infrastructure.AuxDataStore.csproj" />
   </Folder>
+  <Folder Name="/src/Infrastructure/Csv/">
+    <Project Path="src/Infrastructure/Csv/Bakalari.Infrastructure.Csv.csproj" />
+  </Folder>
   <Folder Name="/src/Infrastructure/DataConnector/">
     <Project Path="src/Infrastructure/DataConnector/BakaRoster.Infrastructure.DataConnector.csproj" />
   </Folder>
