@@ -8,6 +8,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Domain\BakaRoster.Domain.csproj" />
+    <ProjectReference Include="..\..\..\RosterLib\src\RosterLib.Domain\RosterLib.Domain.csproj" />
   </ItemGroup>
 
 </Project>

@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\..\RosterLib\src\RosterLib.Csv\RosterLib.Csv.csproj" />
+  </ItemGroup>
+
 </Project>
